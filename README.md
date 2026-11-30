@@ -135,6 +135,12 @@ This repository provides a curated list of AI tools, with details on their uses,
     - **Trial Period**: Free to try.
     - **Link**: [Visit LandscapioAI](https://www.landscapioai.com/)
 
+21. **Nor Canvas**
+    - **Description**: A hosted infinite-canvas workbench for generating, connecting, and recombining images, text, and short videos.
+    - **Pricing**: Freemium
+    - **Trial Period**: New accounts receive 100 welcome credits.
+    - **Link**: [Visit Nor Canvas](https://norcanvas.com/)
+
 ### Text Generation
 1. **ChatGPT**  
    - **Description**: A conversational AI tool by OpenAI for generating text and engaging in discussions.
