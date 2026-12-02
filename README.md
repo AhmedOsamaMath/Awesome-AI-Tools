@@ -432,6 +432,11 @@ This repository provides a curated list of AI tools, with details on their uses,
 
 ---
 
+
+**[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)**  
+- **Description**: Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
+- **Pricing**: MIT source and free recorded lesson playback; generation requires model API keys.
+- **Trial Period**: No trial limit for the open-source code.
 ## Contributing
 If you know of an AI tool that isn't listed here, feel free to submit a pull request! Please include:
 - Name
