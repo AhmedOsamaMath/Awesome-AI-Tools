@@ -432,6 +432,11 @@ This repository provides a curated list of AI tools, with details on their uses,
 
 ---
 
+
+**[ViralForge](https://github.com/fendouai/ViralForge)**  
+- **Description**: Local short-video structure analysis and editable VFML project exports through CLI and MCP.
+- **Pricing**: Apache-2.0 local CLI/MCP; optional external model services have separate costs.
+- **Trial Period**: No trial limit for the open-source code.
 ## Contributing
 If you know of an AI tool that isn't listed here, feel free to submit a pull request! Please include:
 - Name
