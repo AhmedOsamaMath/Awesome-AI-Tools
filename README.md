@@ -429,6 +429,12 @@ This repository provides a curated list of AI tools, with details on their uses,
     - **Pricing**: Subscription-based
     - **Trial Period**: Free trial available
     - **Link**: [Visit Slip.stream](https://www.slip.stream)
+   
+    - 18. **RemoveVocals.app**  
+    - **Description**: Free browser-based AI vocal remover that splits any song into vocals and instrumental as 44.1 kHz stereo WAV with no upload or sign-up.
+    - **Pricing**: Free
+    - **Trial Period**: Not applicable.
+    - **Link**: [Visit RemoveVocals.app](https://removevocals.app/)
 
 ---
 
