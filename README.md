@@ -238,6 +238,11 @@ This repository provides a curated list of AI tools, with details on their uses,
    - **Pricing**: Paid
    - **Trial Period**: Available.
    - **Link**: [Visit Forefront](https://www.forefront.ai)
+4.  **Seb AI**
+
+   - **Description**: AI assistant for chat, code and images.
+   -  **Pricing**: Free
+   -   **Link**: [Visit Seb AI](https://sebaioffical.lovable.app)
 
 ### Code Assistance
 1. **GitHub Copilot**  
