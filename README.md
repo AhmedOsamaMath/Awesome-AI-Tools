@@ -430,6 +430,12 @@ This repository provides a curated list of AI tools, with details on their uses,
     - **Trial Period**: Free trial available
     - **Link**: [Visit Slip.stream](https://www.slip.stream)
 
+18. **SealedIn**
+   - **Description**: Privacy-focused AI router with no account or registration required, uncensored models and abliterated routes.
+   - **Pricing**: Prepaid inference; free public MCP model and documentation discovery.
+   - **Trial Period**: No free inference trial advertised; MCP discovery needs no API key.
+   - **Link**: [Visit SealedIn](https://sealedin.ai)
+
 ---
 
 ## Contributing
