@@ -432,6 +432,11 @@ This repository provides a curated list of AI tools, with details on their uses,
 
 ---
 
+
+**[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)**
+- **Description**: A tutor skill with source-grounded study planning, table-driven permissions and scripted behavior checks; own-material generation requires API keys.
+- **Pricing**: MIT source and mock benchmark are free; own-material generation requires external API keys.
+- **Trial Period**: No trial limit for the source code.
 ## Contributing
 If you know of an AI tool that isn't listed here, feel free to submit a pull request! Please include:
 - Name
