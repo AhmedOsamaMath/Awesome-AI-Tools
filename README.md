@@ -429,6 +429,7 @@ This repository provides a curated list of AI tools, with details on their uses,
     - **Pricing**: Subscription-based
     - **Trial Period**: Free trial available
     - **Link**: [Visit Slip.stream](https://www.slip.stream)
+18. **[LobbyClip](https://www.lobbyclip.com/)** — **Description**: Turns two photos into short AI duo videos for friends, couples and pets. **Pricing**: Paid, one-time videos from $4.99 (480p) or $8.99 (720p), no subscription. **Trial Period**: Eligible Google accounts get one lifetime 3-second 480p trial during Beijing time 16:00–10:00 next day, subject to capacity; free photo-layout preview, no ongoing free video tier.
 
 ---
 
