@@ -327,6 +327,12 @@ This repository provides a curated list of AI tools, with details on their uses,
    - **Trial Period**: Free trial available.
    - **Link**: [Visit Bearly AI](https://bearly.ai)
 
+7. **Sofia**
+   - **Description**: Drafts social posts from photos and adapts the wording to each network.
+   - **Pricing**: Freemium
+   - **Trial Period**: Ongoing free plan with four posts per network per month.
+   - **Link**: [Visit Sofia](https://www.sofia-post.com/en)
+
 ### Other AI Tools
 1. **Runway**  
    - **Description**: A creative suite for generating video, editing, and image manipulation using AI.
