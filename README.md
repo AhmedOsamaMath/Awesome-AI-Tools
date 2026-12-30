@@ -382,6 +382,13 @@ This repository provides a curated list of AI tools, with details on their uses,
    - **Trial Period**: Free basic version available.
    - **Link**: [Visit tl;dv.io](https://www.tldv.io)
 
+10. **NeoMundi**
+   - **Description**: Compare observations from two AI agent workflows to identify which step changed its reported usage.
+   - **Pricing**: Free local example; hosted measurement is a paid service with a trial.
+   - **Trial Period**: Hosted trial includes 500 observations.
+   - **Link**: [NeoMundi](https://neomundi.io/)
+
+
 10. **Wonderplan**  
     - **Description**: AI-based tool to assist with project planning, providing insights and suggestions.
     - **Pricing**: Freemium
