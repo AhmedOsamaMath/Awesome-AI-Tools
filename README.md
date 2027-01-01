@@ -239,6 +239,12 @@ This repository provides a curated list of AI tools, with details on their uses,
    - **Trial Period**: Available.
    - **Link**: [Visit Forefront](https://www.forefront.ai)
 
+4. **ChatPine**
+   - **Description**: Answers website visitors from a support knowledge base and offers human handoff.
+   - **Pricing**: Freemium
+   - **Trial Period**: 14 days without a card, then a free plan is available.
+   - **Link**: [Visit ChatPine](https://chatpine.com/skills)
+
 ### Code Assistance
 1. **GitHub Copilot**  
    - **Description**: An AI pair programmer that helps you write code faster.
