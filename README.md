@@ -430,6 +430,12 @@ This repository provides a curated list of AI tools, with details on their uses,
     - **Trial Period**: Free trial available
     - **Link**: [Visit Slip.stream](https://www.slip.stream)
 
+18. **GenPlenty**
+    - **Description**: Generates videos from text or still images and shows the estimated credit cost before rendering.
+    - **Pricing**: Paid subscriptions with monthly credits.
+    - **Trial Period**: No fixed trial period advertised. Promotional credits depend on eligibility and daily availability.
+    - **Link**: [Visit GenPlenty](https://genplenty.com/)
+
 ---
 
 ## Contributing
